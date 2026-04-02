@@ -1,0 +1,21 @@
+package com.numberutil;
+
+public class NumberUtils {
+    public static boolean isEven(int n) {
+        return n % 2 == 0;
+    }
+
+    public static boolean isOdd(int n) {
+        return n % 2 != 0;
+    }
+
+    public static int sumOfDigits(int n) {
+        int sum = 0;
+        n = Math.abs(n);
+        while (n > 0) {
+            sum += n % 10;
+            n /= 10;
+        }
+        return sum;
+    }
+}
